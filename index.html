@@ -1,0 +1,55 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Природные звуки</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="player" role="region" aria-label="Выбор природного звука">
+      <h1 class="player__title">Звуки природы</h1>
+      <section class="player__panel" aria-label="Настройка громкости">
+        <label class="volume" for="volume">
+          <span class="volume__label">Громкость</span>
+          <input
+            class="volume__slider"
+            id="volume"
+            type="range"
+            min="0"
+            max="100"
+            value="50"
+            step="1"
+            aria-valuemin="0"
+            aria-valuemax="100"
+            aria-valuenow="50"
+          />
+          <output class="volume__value" for="volume">50%</output>
+        </label>
+      </section>
+      <section class="player__panel" aria-label="Список звуков">
+        <div class="sound-grid">
+          <button class="sound-button" type="button" data-sound="summer" aria-pressed="false">
+            <span class="sound-button__icon" aria-hidden="true">
+              <img src="assets/icons/sun.svg" alt="" />
+            </span>
+            <span class="sound-button__label">Летний лес</span>
+          </button>
+          <button class="sound-button" type="button" data-sound="rain" aria-pressed="false">
+            <span class="sound-button__icon" aria-hidden="true">
+              <img src="assets/icons/cloud-rain.svg" alt="" />
+            </span>
+            <span class="sound-button__label">Ливень</span>
+          </button>
+          <button class="sound-button" type="button" data-sound="winter" aria-pressed="false">
+            <span class="sound-button__icon" aria-hidden="true">
+              <img src="assets/icons/cloud-snow.svg" alt="" />
+            </span>
+            <span class="sound-button__label">Зимний ветер</span>
+          </button>
+        </div>
+      </section>
+    </main>
+    <script type="module" src="dist/app.js"></script>
+  </body>
+</html>
